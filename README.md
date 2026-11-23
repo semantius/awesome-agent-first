@@ -8,7 +8,7 @@ Agent-first is not agent-only. "First" is a claim about priority, in the way *mo
 
 Always-on agents gain the most from agent-first software, because they work while nobody is watching. Grok Bot and Meta's Muse each get a cloud computer of their own, but mostly reach other software through its screens, signed in as a person: they act with all of that person's access, the software records their work as the person's, and their work breaks when a screen changes. Agent-first software gives such an agent an interface and guidance built for it, covering everything a user does rather than the records alone, and can give it a credential of its own, so the records name the agent and not the person. An MCP server that wraps part of a product helps only as far as it reaches, and the agent falls back to the screens for the rest.
 
-**Scope.** This list covers the producer side: software that an agent operates. It does not cover agents themselves, or the frameworks, orchestrators and SDKs used to build them. Adjacent lists are under [Related Lists](#related-lists). Every listed piece of software must meet [the inclusion criteria](contributing.md#gate-one-the-definition) and clear [a separate quality bar](contributing.md#gate-two-the-quality-bar), both spelled out there. The last two sections are reference material rather than entries: they hold the standards the clauses refer to, and the rubrics and writing worth reading. Only gated software entries carry tags.
+**Scope.** This list covers the producer side: software that an agent operates. It does not cover agents themselves, or the frameworks, orchestrators and SDKs used to build them. Adjacent lists are under [Related Lists](#related-lists). Every listed piece of software must meet [the inclusion criteria](contributing.md#gate-one-the-definition) and clear [a separate quality bar](contributing.md#gate-two-the-quality-bar), both spelled out there. The last two sections are reference material rather than entries: they hold the standards the clauses refer to, and the rubrics and writing worth reading. Only gated software entries carry tags. `cloud` means the vendor runs and manages the software for you, and `self-host` means you can run it on your own servers; an entry offered both ways carries both.
 
 **Disclosure.** This list is maintained by the author of Semantius, listed under Data Platforms in its normal category slot, in the same format as every other entry, and held to the same two gates.
 
@@ -40,25 +40,25 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 - [ANOSF CRM](https://github.com/anosf/crm) - CRM whose REST API, MCP server and CLI share one service layer, with a reversible audit trail. (`MIT`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Headless CRM](https://github.com/Cam-Smith-One/Headless_CRM) - MCP-native, API-first CRM built for AI agents. (`AGPL-3.0`, `self-host`, `MCP`, `REST`, `UI`)
-- [Planhat](https://www.planhat.com) - Customer platform for B2B commercial teams that brings customer data, collaboration and automation together across the customer lifecycle. (`hosted`, `REST`, `MCP`, `UI`)
+- [Planhat](https://www.planhat.com) - Customer platform for B2B commercial teams that brings customer data, collaboration and automation together across the customer lifecycle. (`cloud`, `REST`, `MCP`, `UI`)
 - [Twenty](https://twenty.com) - Modular CRM built as an open alternative to Salesforce. ([Source Code](https://github.com/twentyhq/twenty)) (`AGPL-3.0 core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Customer Support
 
-- [Plain](https://www.plain.com) - Support platform for B2B teams that brings email, Slack, Microsoft Teams, chat, Discord and contact forms into one queue. (`hosted`, `GraphQL`, `MCP`, `UI`)
+- [Plain](https://www.plain.com) - Support platform for B2B teams that brings email, Slack, Microsoft Teams, chat, Discord and contact forms into one queue. (`cloud`, `GraphQL`, `MCP`, `UI`)
 
 ## Recruiting
 
-- [Lovelio](https://lovelio.ai) - Recruitment software for agencies that combines applicant tracking, CRM, sourcing, screening calls and business development. (`hosted`, `MCP`, `OpenAPI`, `UI`)
+- [Lovelio](https://lovelio.ai) - Recruitment software for agencies that combines applicant tracking, CRM, sourcing, screening calls and business development. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 
 ## Content Management
 
-- [Contentful](https://www.contentful.com) - API-first composable content platform. (`hosted`, `REST`, `MCP`, `UI`)
-- [Storyblok](https://www.storyblok.com) - Headless CMS with a visual editor. (`hosted`, `REST`, `MCP`, `UI`)
-- [Strapi](https://strapi.io) - Headless CMS written in JavaScript and TypeScript. ([Source Code](https://github.com/strapi/strapi)) (`MIT core`, `self-host`, `MCP`, `REST`, `UI`)
+- [Contentful](https://www.contentful.com) - API-first composable content platform. (`cloud`, `REST`, `MCP`, `UI`)
+- [Storyblok](https://www.storyblok.com) - Headless CMS with a visual editor. (`cloud`, `REST`, `MCP`, `UI`)
+- [Strapi](https://strapi.io) - Headless CMS written in JavaScript and TypeScript. ([Source Code](https://github.com/strapi/strapi)) (`MIT core`, `cloud`, `self-host`, `MCP`, `REST`, `UI`)
 ## Knowledge Bases
 
-- [AgentDocs](https://agentdocs.eu) - Collaborative Markdown documentation platform where AI agents are first-class users. (`hosted`, `MCP`, `REST`, `UI`)
+- [AgentDocs](https://agentdocs.eu) - Collaborative Markdown documentation platform where AI agents are first-class users. (`cloud`, `MCP`, `REST`, `UI`)
 
 ## Localization
 
@@ -66,14 +66,14 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 ## Document Sharing
 
-- [Fastio](https://fast.io) - Project workspaces that hold the files for a team and its AI agents. (`hosted`, `MCP`, `REST`, `CLI`, `UI`)
+- [Fastio](https://fast.io) - Project workspaces that hold the files for a team and its AI agents. (`cloud`, `MCP`, `REST`, `CLI`, `UI`)
 - [Papermark](https://www.papermark.com) - Data room and document sharing platform with page-level analytics and granular permissions. ([Source Code](https://github.com/mfts/papermark)) (`AGPL-3.0 core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Electronic Signatures
 
-- [Docusign](https://www.docusign.com) - Electronic signature and agreement management platform. (`hosted`, `MCP`, `OpenAPI`, `UI`)
-- [eSignatures.com](https://esignatures.com) - Mobile-first electronic signature platform whose contracts and templates are written in Markdown. (`hosted`, `MCP`, `REST`, `UI`)
-- [signNow](https://www.signnow.com) - Electronic signature platform for sending, signing and managing documents. (`hosted`, `MCP`, `REST`, `UI`)
+- [Docusign](https://www.docusign.com) - Electronic signature and agreement management platform. (`cloud`, `MCP`, `OpenAPI`, `UI`)
+- [eSignatures.com](https://esignatures.com) - Mobile-first electronic signature platform whose contracts and templates are written in Markdown. (`cloud`, `MCP`, `REST`, `UI`)
+- [signNow](https://www.signnow.com) - Electronic signature platform for sending, signing and managing documents. (`cloud`, `MCP`, `REST`, `UI`)
 
 ## Commerce
 
@@ -81,36 +81,36 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 ## Project and Work Management
 
-- [monday.com](https://monday.com) - Work platform where people and AI agents manage and run work together. (`hosted`, `GraphQL`, `MCP`, `UI`)
+- [monday.com](https://monday.com) - Work platform where people and AI agents manage and run work together. (`cloud`, `GraphQL`, `MCP`, `UI`)
 - [Plane](https://plane.so) - Project management with projects and a wiki, for teams and AI agents. ([Source Code](https://github.com/makeplane/plane)) (`AGPL-3.0 core`, `self-host`, `MCP`, `REST`, `UI`)
 
 ## Scheduling
 
-- [Cal.com](https://cal.com) - Customizable scheduling software for online bookings. (`hosted`, `MCP`, `REST`, `OpenAPI`, `UI`)
+- [Cal.com](https://cal.com) - Customizable scheduling software for online bookings. (`cloud`, `MCP`, `REST`, `OpenAPI`, `UI`)
 
 ## Data Platforms
 
 - [Appwrite](https://appwrite.io) - Developer platform with authentication, databases, storage, functions, messaging and sites. ([Source Code](https://github.com/appwrite/appwrite)) (`BSD-3-Clause`, `self-host`, `MCP`, `CLI`, `UI`)
-- [Baserow](https://baserow.io) - No-code database and application builder. ([Source Code](https://gitlab.com/baserow/baserow)) (`MIT core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
-- [Busabase](https://busabase.com) - Database and workspace shared by agents and people, where every change keeps its history and important writes can wait for review. (`hosted`, `MCP`, `OpenAPI`, `CLI`, `UI`)
-- [Directus](https://directus.com) - Collaborative backend and headless CMS over any database, with a no-code interface. ([Source Code](https://github.com/directus/directus)) (`MSCL-1.0-GPL`, `self-host`, `MCP`, `REST`, `UI`)
-- [ERP.AI](https://www.erp.ai) - Business app platform of tables, workflows and pages, with ready-made apps for finance, HR, CRM and operations. (`hosted`, `Skills`, `REST`, `UI`)
+- [Baserow](https://baserow.io) - No-code database and application builder. ([Source Code](https://gitlab.com/baserow/baserow)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Busabase](https://busabase.com) - Database and workspace shared by agents and people, where every change keeps its history and important writes can wait for review. (`cloud`, `MCP`, `OpenAPI`, `CLI`, `UI`)
+- [Directus](https://directus.com) - Collaborative backend and headless CMS over any database, with a no-code interface. ([Source Code](https://github.com/directus/directus)) (`MSCL-1.0-GPL`, `cloud`, `self-host`, `MCP`, `REST`, `UI`)
+- [ERP.AI](https://www.erp.ai) - Business app platform of tables, workflows and pages, with ready-made apps for finance, HR, CRM and operations. (`cloud`, `Skills`, `REST`, `UI`)
 - [NocoDB](https://nocodb.com) - No-code platform on top of a database, as an alternative to Airtable. ([Source Code](https://github.com/nocodb/nocodb)) (`Sustainable Use`, `self-host`, `MCP`, `OpenAPI`, `UI`)
-- [Palantir Foundry Ontology](https://www.palantir.com/docs/foundry/ontology/overview) - Operational layer that sits on top of the data integrated into Palantir Foundry. (`hosted`, `REST`, `CLI`, `UI`)
-- [Semantius](https://www.semantius.com) - Data platform on PostgreSQL that enforces business rules, approvals and permissions for every person, app and agent. ([Source Code](https://github.com/semantius/semantius)) (`MIT`, `self-host`, `MCP`, `CLI`, `UI`)
-- [Superhuman Docs](https://superhuman.com/docs) - Workspace of docs with tables, formulas and buttons, formerly Coda. (`hosted`, `MCP`, `OpenAPI`, `UI`)
+- [Palantir Foundry Ontology](https://www.palantir.com/docs/foundry/ontology/overview) - Operational layer that sits on top of the data integrated into Palantir Foundry. (`cloud`, `REST`, `CLI`, `UI`)
+- [Semantius](https://www.semantius.com) - Application backend on PostgreSQL with a data model, business rules, approvals and permissions. ([Source Code](https://github.com/semantius/semantius)) (`MIT`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
+- [Superhuman Docs](https://superhuman.com/docs) - Workspace of docs with tables, formulas and buttons, formerly Coda. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 
 ## Software Development
 
-- [GitHub](https://github.com) - Developer platform for hosting code and building software together. (`hosted`, `MCP`, `CLI`, `OpenAPI`, `UI`)
+- [GitHub](https://github.com) - Developer platform for hosting code and building software together. (`cloud`, `MCP`, `CLI`, `OpenAPI`, `UI`)
 
 ## Edge and Content Delivery
 
-- [Fastly](https://www.fastly.com) - Edge cloud platform for content delivery, security and compute. (`hosted`, `MCP`, `CLI`, `REST`, `UI`)
+- [Fastly](https://www.fastly.com) - Edge cloud platform for content delivery, security and compute. (`cloud`, `MCP`, `CLI`, `REST`, `UI`)
 
 ## Communication Systems
 
-- [AgentMail](https://www.agentmail.to) - Email provider that gives AI agents real inboxes over an API. (`hosted`, `REST`, `MCP`, `IMAP`)
+- [AgentMail](https://www.agentmail.to) - Email provider that gives AI agents real inboxes over an API. (`cloud`, `REST`, `MCP`, `IMAP`)
 - [AgenticMail](https://github.com/agenticmail/agenticmail) - Email, SMS and phone-call infrastructure for AI agents. (`MIT`, `self-host`, `MCP`, `IMAP`, `UI`)
 - [Hook0](https://www.hook0.com) - Webhooks as a service that handles delivery, retries and security for outgoing webhooks. ([Source Code](https://github.com/hook0/hook0)) (`SSPL-1.0`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Novu](https://novu.co) - Notification infrastructure that reaches users in-app and over email, SMS, push and messaging apps through one API. ([Source Code](https://github.com/novuhq/novu)) (`MIT core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
@@ -133,8 +133,8 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 ## Product Analytics
 
-- [Databuddy](https://www.databuddy.cc) - Cookieless product analytics for visitors, events, funnels and goals. (`hosted`, `MCP`, `OpenAPI`, `UI`)
-- [PostHog](https://posthog.com) - Developer platform for analytics, session replay, feature flags, experiments, error tracking, logs and AI observability. ([Source Code](https://github.com/PostHog/posthog)) (`MIT core`, `hosted`, `MCP`, `OpenAPI`, `UI`)
+- [Databuddy](https://www.databuddy.cc) - Cookieless product analytics for visitors, events, funnels and goals. (`cloud`, `MCP`, `OpenAPI`, `UI`)
+- [PostHog](https://posthog.com) - Developer platform for analytics, session replay, feature flags, experiments, error tracking, logs and AI observability. ([Source Code](https://github.com/PostHog/posthog)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Umami](https://umami.is) - Web and product analytics without cookies. ([Source Code](https://github.com/umami-software/umami)) (`MIT`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Standards

@@ -90,10 +90,12 @@ Record what you read, and link it. If you ran the round trip live, record the ag
 
 ## Entry format
 
-One line, a dash separator, an objective description that starts with a capital and ends with a period, no hard wrapping, and at most five tokens.
+One line, a dash separator, an objective description that starts with a capital and ends with a period, and no hard wrapping.
 
 ```
 - [Name](https://example.com) - Objective description of what it is. ([Source Code](https://github.com/x/y)) (`MIT`, `self-host`, `MCP`, `CLI`, `UI`)
 ```
+
+Tag `cloud` when the vendor runs and manages the software for you, and `self-host` when you can run it on your own servers. Use both when both are offered.
 
 Describe the project, not this list. "Mobile operating system for Apple phones and tablets", not "Resources and tools for iOS development". Vendor taglines get rewritten. Leave out counts, such as the number of tools, endpoints or paths, because they go stale.
