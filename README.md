@@ -41,7 +41,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [ANOSF CRM](https://github.com/anosf/crm) - CRM whose REST API, MCP server and CLI share one service layer, with a reversible audit trail. (`MIT`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Headless CRM](https://github.com/Cam-Smith-One/Headless_CRM) - MCP-native, API-first CRM built for AI agents. (`AGPL-3.0`, `self-host`, `MCP`, `REST`, `UI`)
 - [Planhat](https://www.planhat.com) - Customer platform for B2B commercial teams that brings customer data, collaboration and automation together across the customer lifecycle. (`cloud`, `REST`, `MCP`, `UI`)
-- [Twenty](https://twenty.com) - Modular CRM built as an open alternative to Salesforce. ([Source Code](https://github.com/twentyhq/twenty)) (`AGPL-3.0 core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Twenty](https://twenty.com) - Modular CRM built as an open alternative to Salesforce. ([Source Code](https://github.com/twentyhq/twenty)) (`AGPL-3.0 core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Customer Support
 
@@ -62,12 +62,12 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 ## Localization
 
-- [Tolgee](https://tolgee.io) - Localization platform with in-app translation and collaborative tools. ([Source Code](https://github.com/tolgee/tolgee-platform)) (`Apache-2.0 core`, `self-host`, `MCP`, `CLI`, `UI`)
+- [Tolgee](https://tolgee.io) - Localization platform with in-app translation and collaborative tools. ([Source Code](https://github.com/tolgee/tolgee-platform)) (`Apache-2.0 core`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 
 ## Document Sharing
 
 - [Fastio](https://fast.io) - Project workspaces that hold the files for a team and its AI agents. (`cloud`, `MCP`, `REST`, `CLI`, `UI`)
-- [Papermark](https://www.papermark.com) - Data room and document sharing platform with page-level analytics and granular permissions. ([Source Code](https://github.com/mfts/papermark)) (`AGPL-3.0 core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Papermark](https://www.papermark.com) - Data room and document sharing platform with page-level analytics and granular permissions. ([Source Code](https://github.com/mfts/papermark)) (`AGPL-3.0 core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Electronic Signatures
 
@@ -77,12 +77,12 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 ## Commerce
 
-- [Saleor](https://saleor.io) - Headless, GraphQL-first e-commerce platform. ([Source Code](https://github.com/saleor/saleor)) (`BSD-3-Clause`, `self-host`, `GraphQL`, `MCP`, `UI`)
+- [Saleor](https://saleor.io) - Headless, GraphQL-first e-commerce platform. ([Source Code](https://github.com/saleor/saleor)) (`BSD-3-Clause`, `cloud`, `self-host`, `GraphQL`, `MCP`, `UI`)
 
 ## Project and Work Management
 
 - [monday.com](https://monday.com) - Work platform where people and AI agents manage and run work together. (`cloud`, `GraphQL`, `MCP`, `UI`)
-- [Plane](https://plane.so) - Project management with projects and a wiki, for teams and AI agents. ([Source Code](https://github.com/makeplane/plane)) (`AGPL-3.0 core`, `self-host`, `MCP`, `REST`, `UI`)
+- [Plane](https://plane.so) - Project management with projects and a wiki, for teams and AI agents. ([Source Code](https://github.com/makeplane/plane)) (`AGPL-3.0 core`, `cloud`, `self-host`, `MCP`, `REST`, `UI`)
 
 ## Scheduling
 
@@ -90,19 +90,19 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 ## Data Platforms
 
-- [Appwrite](https://appwrite.io) - Developer platform with authentication, databases, storage, functions, messaging and sites. ([Source Code](https://github.com/appwrite/appwrite)) (`BSD-3-Clause`, `self-host`, `MCP`, `CLI`, `UI`)
+- [Appwrite](https://appwrite.io) - Developer platform with authentication, databases, storage, functions, messaging and sites. ([Source Code](https://github.com/appwrite/appwrite)) (`BSD-3-Clause`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Baserow](https://baserow.io) - No-code database and application builder. ([Source Code](https://gitlab.com/baserow/baserow)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Busabase](https://busabase.com) - Database and workspace shared by agents and people, where every change keeps its history and important writes can wait for review. (`cloud`, `MCP`, `OpenAPI`, `CLI`, `UI`)
 - [Directus](https://directus.com) - Collaborative backend and headless CMS over any database, with a no-code interface. ([Source Code](https://github.com/directus/directus)) (`MSCL-1.0-GPL`, `cloud`, `self-host`, `MCP`, `REST`, `UI`)
 - [ERP.AI](https://www.erp.ai) - Business app platform of tables, workflows and pages, with ready-made apps for finance, HR, CRM and operations. (`cloud`, `Skills`, `REST`, `UI`)
-- [NocoDB](https://nocodb.com) - No-code platform on top of a database, as an alternative to Airtable. ([Source Code](https://github.com/nocodb/nocodb)) (`Sustainable Use`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [NocoDB](https://nocodb.com) - No-code platform on top of a database, as an alternative to Airtable. ([Source Code](https://github.com/nocodb/nocodb)) (`Sustainable Use`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Palantir Foundry Ontology](https://www.palantir.com/docs/foundry/ontology/overview) - Operational layer that sits on top of the data integrated into Palantir Foundry. (`cloud`, `REST`, `CLI`, `UI`)
 - [Semantius](https://www.semantius.com) - Application backend on PostgreSQL with a data model, business rules, approvals and permissions. ([Source Code](https://github.com/semantius/semantius)) (`MIT`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Superhuman Docs](https://superhuman.com/docs) - Workspace of docs with tables, formulas and buttons, formerly Coda. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 
 ## Software Development
 
-- [GitHub](https://github.com) - Developer platform for hosting code and building software together. (`cloud`, `MCP`, `CLI`, `OpenAPI`, `UI`)
+- [GitHub](https://github.com) - Developer platform for hosting code and building software together. (`cloud`, `self-host`, `MCP`, `CLI`, `OpenAPI`, `UI`)
 
 ## Edge and Content Delivery
 
@@ -112,30 +112,29 @@ Always-on agents gain the most from agent-first software, because they work whil
 
 - [AgentMail](https://www.agentmail.to) - Email provider that gives AI agents real inboxes over an API. (`cloud`, `REST`, `MCP`, `IMAP`)
 - [AgenticMail](https://github.com/agenticmail/agenticmail) - Email, SMS and phone-call infrastructure for AI agents. (`MIT`, `self-host`, `MCP`, `IMAP`, `UI`)
-- [Hook0](https://www.hook0.com) - Webhooks as a service that handles delivery, retries and security for outgoing webhooks. ([Source Code](https://github.com/hook0/hook0)) (`SSPL-1.0`, `self-host`, `MCP`, `OpenAPI`, `UI`)
-- [Novu](https://novu.co) - Notification infrastructure that reaches users in-app and over email, SMS, push and messaging apps through one API. ([Source Code](https://github.com/novuhq/novu)) (`MIT core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Hook0](https://www.hook0.com) - Webhooks as a service that handles delivery, retries and security for outgoing webhooks. ([Source Code](https://github.com/hook0/hook0)) (`SSPL-1.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Novu](https://novu.co) - Notification infrastructure that reaches users in-app and over email, SMS, push and messaging apps through one API. ([Source Code](https://github.com/novuhq/novu)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Secrets and Access Management
 
-- [Infisical](https://infisical.com) - Identity security platform for managing identities, secrets, certificates and access. ([Source Code](https://github.com/Infisical/infisical)) (`MIT core`, `self-host`, `MCP`, `CLI`, `UI`)
+- [Infisical](https://infisical.com) - Identity security platform for managing identities, secrets, certificates and access. ([Source Code](https://github.com/Infisical/infisical)) (`MIT core`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Keyorix](https://keyorix.com) - Secrets management server with versioned secrets, dynamic credentials and rotation. ([Source Code](https://github.com/keyorixhq/keyorix)) (`AGPL-3.0`, `self-host`, `CLI`, `OpenAPI`, `UI`)
 
 ## Workflow Automation
 
-- [Activepieces](https://www.activepieces.com) - Workspace combining AI chat, agents, automation flows and tables with app integrations. ([Source Code](https://github.com/activepieces/activepieces)) (`MIT core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
-- [FlowFuse](https://flowfuse.com) - Industrial data platform for building, managing, scaling and securing Node-RED solutions. ([Source Code](https://github.com/FlowFuse/flowfuse)) (`Apache-2.0 core`, `self-host`, `MCP`, `OpenAPI`, `UI`)
-- [n8n](https://n8n.io) - Workflow automation platform that combines visual building with custom code and AI capabilities. ([Source Code](https://github.com/n8n-io/n8n)) (`Sustainable Use`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Activepieces](https://www.activepieces.com) - Workspace combining AI chat, agents, automation flows and tables with app integrations. ([Source Code](https://github.com/activepieces/activepieces)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [FlowFuse](https://flowfuse.com) - Industrial data platform for building, managing, scaling and securing Node-RED solutions. ([Source Code](https://github.com/FlowFuse/flowfuse)) (`Apache-2.0 core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [n8n](https://n8n.io) - Workflow automation platform that combines visual building with custom code and AI capabilities. ([Source Code](https://github.com/n8n-io/n8n)) (`Sustainable Use`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Monitoring and Incident Response
 
-- [Keep](https://www.keephq.dev) - Alert management and AIOps platform. ([Source Code](https://github.com/keephq/keep)) (`MIT core`, `self-host`, `CLI`, `OpenAPI`, `UI`)
-- [OpenStatus](https://www.openstatus.dev) - Uptime monitoring and status page platform with incident management. ([Source Code](https://github.com/openstatusHQ/openstatus)) (`AGPL-3.0`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [OpenStatus](https://www.openstatus.dev) - Uptime monitoring and status page platform with incident management. ([Source Code](https://github.com/openstatusHQ/openstatus)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Product Analytics
 
 - [Databuddy](https://www.databuddy.cc) - Cookieless product analytics for visitors, events, funnels and goals. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 - [PostHog](https://posthog.com) - Developer platform for analytics, session replay, feature flags, experiments, error tracking, logs and AI observability. ([Source Code](https://github.com/PostHog/posthog)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
-- [Umami](https://umami.is) - Web and product analytics without cookies. ([Source Code](https://github.com/umami-software/umami)) (`MIT`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Umami](https://umami.is) - Web and product analytics without cookies. ([Source Code](https://github.com/umami-software/umami)) (`MIT`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Standards
 
