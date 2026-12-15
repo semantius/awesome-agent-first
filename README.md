@@ -33,6 +33,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Workflow Automation](#workflow-automation)
 - [Monitoring and Incident Response](#monitoring-and-incident-response)
 - [Product Analytics](#product-analytics)
+- [Search and Website Optimization](#search-and-website-optimization)
 - [Standards](#standards)
 - [Assessment and Reading](#assessment-and-reading)
 
@@ -137,6 +138,10 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Databuddy](https://www.databuddy.cc) - Cookieless product analytics for visitors, events, funnels and goals. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 - [PostHog](https://posthog.com) - Developer platform for analytics, session replay, feature flags, experiments, error tracking, logs and AI observability. ([Source Code](https://github.com/PostHog/posthog)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Umami](https://umami.is) - Web and product analytics without cookies. ([Source Code](https://github.com/umami-software/umami)) (`MIT`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+
+## Search and Website Optimization
+
+- [Lumar](https://www.lumar.io) - Website optimization platform for technical SEO, AI search visibility, web accessibility and site speed. (`cloud`, `GraphQL`, `MCP`, `UI`)
 
 ## Standards
 
