@@ -138,6 +138,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Activepieces](https://www.activepieces.com) - Workspace combining AI chat, agents, automation flows and tables with app integrations. ([Source Code](https://github.com/activepieces/activepieces)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [FlowFuse](https://flowfuse.com) - Industrial data platform for building, managing, scaling and securing Node-RED solutions. ([Source Code](https://github.com/FlowFuse/flowfuse)) (`Apache-2.0 core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [n8n](https://n8n.io) - Workflow automation platform that combines visual building with custom code and AI capabilities. ([Source Code](https://github.com/n8n-io/n8n)) (`Sustainable Use`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Monitoring and Incident Response
 
