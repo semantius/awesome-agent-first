@@ -26,6 +26,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Project and Work Management](#project-and-work-management)
 - [Scheduling](#scheduling)
 - [Data Platforms](#data-platforms)
+- [Data Catalogs](#data-catalogs)
 - [Software Development](#software-development)
 - [Edge and Content Delivery](#edge-and-content-delivery)
 - [Communication Systems](#communication-systems)
@@ -42,6 +43,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [ANOSF CRM](https://github.com/anosf/crm) - CRM whose REST API, MCP server and CLI share one service layer, with a reversible audit trail. (`MIT`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Headless CRM](https://github.com/Cam-Smith-One/Headless_CRM) - MCP-native, API-first CRM built for AI agents. (`AGPL-3.0`, `self-host`, `MCP`, `REST`, `UI`)
 - [Planhat](https://www.planhat.com) - Customer platform for B2B commercial teams that brings customer data, collaboration and automation together across the customer lifecycle. (`cloud`, `REST`, `MCP`, `UI`)
+- [Relaticle](https://relaticle.com) - CRM for companies, people, opportunities, tasks and notes, with synced email and calendars and a built-in AI assistant. ([Source Code](https://github.com/relaticle/relaticle)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Twenty](https://twenty.com) - Modular CRM built as an open alternative to Salesforce. ([Source Code](https://github.com/twentyhq/twenty)) (`AGPL-3.0 core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 
 ## Customer Support
@@ -102,6 +104,14 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Runbase](https://getrunbase.com) - Back-office platform combining typed data, workflows, functions and interface pages. ([Source Code](https://github.com/getrunbase/runbase)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Semantius](https://www.semantius.com) - Application backend on PostgreSQL with a data model, business rules, approvals and permissions. ([Source Code](https://github.com/semantius/semantius)) (`MIT`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Superhuman Docs](https://superhuman.com/docs) - Workspace of docs with tables, formulas and buttons, formerly Coda. (`cloud`, `MCP`, `OpenAPI`, `UI`)
+
+## Data Catalogs
+
+- [Apache Gravitino](https://gravitino.apache.org) - Federated metadata catalog for data and AI assets across sources, engines and regions. ([Source Code](https://github.com/apache/gravitino)) (`Apache-2.0`, `self-host`, `MCP`, `OpenAPI`, `CLI`, `UI`)
+- [Bytebase](https://www.bytebase.com) - Platform for reviewing and rolling out database schema and data changes and controlling who can query and export production data. ([Source Code](https://github.com/bytebase/bytebase)) (`MIT core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [DataHub](https://datahub.com) - Data catalog and metadata platform for discovering, documenting and governing data assets, with lineage and data quality monitoring. ([Source Code](https://github.com/datahub-project/datahub)) (`Apache-2.0`, `cloud`, `self-host`, `MCP`, `CLI`, `Skills`, `GraphQL`, `UI`)
+- [OpenMetadata](https://open-metadata.org) - Metadata platform for discovering, documenting and governing data, with lineage, data quality and a business glossary. ([Source Code](https://github.com/open-metadata/OpenMetadata)) (`Apache-2.0 + CCL-1.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Unity Catalog](https://unitycatalog.io) - Open catalog for data and AI assets that tracks tables, volumes, functions and models, where their data lives and who may use them. ([Source Code](https://github.com/unitycatalog/unitycatalog)) (`Apache-2.0`, `self-host`, `CLI`, `OpenAPI`, `UI`)
 
 ## Software Development
 
