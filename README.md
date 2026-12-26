@@ -99,9 +99,12 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Directus](https://directus.com) - Collaborative backend and headless CMS over any database, with a no-code interface. ([Source Code](https://github.com/directus/directus)) (`MSCL-1.0-GPL`, `cloud`, `self-host`, `MCP`, `REST`, `UI`)
 - [ERP.AI](https://www.erp.ai) - Business app platform of tables, workflows and pages, with ready-made apps for finance, HR, CRM and operations. (`cloud`, `Skills`, `REST`, `UI`)
 - [IntelliStream DataHub](https://intellistream.ai) - Industrial data platform that links events and time series to an ontology of assets, functions and business context. ([Source Code](https://github.com/IntelliStream-DataHub/datahub-platform)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Microsoft Dataverse](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro) - Data store for business applications, with standard and custom tables, server-side logic and role-based security. (`cloud`, `MCP`, `CLI`, `Skills`, `REST`, `UI`)
 - [NocoDB](https://nocodb.com) - No-code platform on top of a database, as an alternative to Airtable. ([Source Code](https://github.com/nocodb/nocodb)) (`Sustainable Use`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Oracle APEX](https://www.oracle.com/apex/) - Low-code platform for building web and mobile applications on Oracle Database. (`cloud`, `self-host`, `MCP`, `CLI`, `Skills`, `UI`)
 - [Palantir Foundry Ontology](https://www.palantir.com/docs/foundry/ontology/overview) - Operational layer that sits on top of the data integrated into Palantir Foundry. (`cloud`, `REST`, `CLI`, `UI`)
 - [Runbase](https://getrunbase.com) - Back-office platform combining typed data, workflows, functions and interface pages. ([Source Code](https://github.com/getrunbase/runbase)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
+- [Salesforce Platform](https://www.salesforce.com/platform/) - Platform for building and running business applications on shared data, metadata, automation and security. (`cloud`, `MCP`, `CLI`, `Skills`, `REST`, `UI`)
 - [Semantius](https://www.semantius.com) - Application backend on PostgreSQL with a data model, business rules, approvals and permissions. ([Source Code](https://github.com/semantius/semantius)) (`MIT`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Superhuman Docs](https://superhuman.com/docs) - Workspace of docs with tables, formulas and buttons, formerly Coda. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 
