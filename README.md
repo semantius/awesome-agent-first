@@ -105,6 +105,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 - [Palantir Foundry Ontology](https://www.palantir.com/docs/foundry/ontology/overview) - Operational layer that sits on top of the data integrated into Palantir Foundry. (`cloud`, `REST`, `CLI`, `UI`)
 - [Runbase](https://getrunbase.com) - Back-office platform combining typed data, workflows, functions and interface pages. ([Source Code](https://github.com/getrunbase/runbase)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Salesforce Platform](https://www.salesforce.com/platform/) - Platform for building and running business applications on shared data, metadata, automation and security. (`cloud`, `MCP`, `CLI`, `Skills`, `REST`, `UI`)
+- [SegmentStream](https://segmentstream.com) - Platform for building and running a company's own apps, workflows and agents on shared records, roles and a data warehouse. (`cloud`, `MCP`, `CLI`, `OpenAPI`, `UI`)
 - [Semantius](https://www.semantius.com) - Application backend on PostgreSQL with a data model, business rules, approvals and permissions. ([Source Code](https://github.com/semantius/semantius)) (`MIT`, `cloud`, `self-host`, `MCP`, `CLI`, `UI`)
 - [Superhuman Docs](https://superhuman.com/docs) - Workspace of docs with tables, formulas and buttons, formerly Coda. (`cloud`, `MCP`, `OpenAPI`, `UI`)
 
