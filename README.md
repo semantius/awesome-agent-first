@@ -156,6 +156,7 @@ Always-on agents gain the most from agent-first software, because they work whil
 ## Search and Website Optimization
 
 - [Lumar](https://www.lumar.io) - Website optimization platform for technical SEO, AI search visibility, web accessibility and site speed. (`cloud`, `GraphQL`, `MCP`, `UI`)
+- [OpenSEO](https://openseo.so) - SEO platform for keyword research, backlink analysis, site audits, rank tracking and AI search visibility. ([Source Code](https://github.com/every-app/open-seo)) (`MIT`, `cloud`, `self-host`, `MCP`, `UI`)
 
 ## Standards
 
