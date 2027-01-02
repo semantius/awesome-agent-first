@@ -41,7 +41,9 @@ Always-on agents gain the most from agent-first software, because they work whil
 ## Customer Relationship Management (CRM)
 
 - [ANOSF CRM](https://github.com/anosf/crm) - CRM whose REST API, MCP server and CLI share one service layer, with a reversible audit trail. (`MIT`, `self-host`, `MCP`, `CLI`, `UI`)
+- [Customermates](https://customermates.com) - CRM for small service businesses, covering contacts, organizations, deals, services and tasks, with an inbox for email and chat conversations. ([Source Code](https://github.com/customermates/customermates)) (`Sustainable Use`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Headless CRM](https://github.com/Cam-Smith-One/Headless_CRM) - MCP-native, API-first CRM built for AI agents. (`AGPL-3.0`, `self-host`, `MCP`, `REST`, `UI`)
+- [Lightfield](https://lightfield.com) - CRM that captures emails, meetings and conversations automatically and keeps customer records up to date from them. (`cloud`, `MCP`, `CLI`, `OpenAPI`, `UI`)
 - [Planhat](https://www.planhat.com) - Customer platform for B2B commercial teams that brings customer data, collaboration and automation together across the customer lifecycle. (`cloud`, `REST`, `MCP`, `UI`)
 - [Relaticle](https://relaticle.com) - CRM for companies, people, opportunities, tasks and notes, with synced email and calendars and a built-in AI assistant. ([Source Code](https://github.com/relaticle/relaticle)) (`AGPL-3.0`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
 - [Twenty](https://twenty.com) - Modular CRM built as an open alternative to Salesforce. ([Source Code](https://github.com/twentyhq/twenty)) (`AGPL-3.0 core`, `cloud`, `self-host`, `MCP`, `OpenAPI`, `UI`)
